@@ -65,6 +65,7 @@ class QNetworkCookie;
 class APIController;
 class AuthController;
 class ClientDataStorage;
+class MaindataStore;
 class SearchJobManager;
 class TorrentSerializer;
 class WebSession;
@@ -284,6 +285,7 @@ private:
     SearchJobManager *m_searchJobManager = nullptr;
     ClientDataStorage *m_clientDataStorage = nullptr;
     TorrentSerializer *m_torrentSerializer = nullptr;
+    MaindataStore *m_maindataStore = nullptr;
 
     struct FailedLogin
     {
